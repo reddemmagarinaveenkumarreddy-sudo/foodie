@@ -1,0 +1,6 @@
+{
+  "name": "FoodieBot – Your Smart Food Assistant",
+  "description": "Ask. Cook. Enjoy! Your personal AI-powered food assistant for recipes, healthy meals, Indian cuisine, desserts, and cooking tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
